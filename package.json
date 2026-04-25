@@ -1,0 +1,16 @@
+{
+  "name": "zen-genesis-os",
+  "version": "1.0.0",
+  "description": "ZEN GENESIS Owned Media OS — D2C Content Generation Engine",
+  "type": "module",
+  "main": "./dist/engines/contentEngine.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "generate": "node --experimental-vm-modules dist/engines/contentEngine.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}
